@@ -15,7 +15,7 @@
 | Project | What it proves |
 |---|---|
 | **[HEOR Studio](https://github.com/andey0Saikiran/heor-studio)** | Study protocols in, machine-verified SAS + SQL out. 2,563 executed checks across 24 groups, 0 failing, mutation-tested. Refuses analyses it cannot compute honestly. |
-| **[tableau-lineage.com](https://tableau-lineage.com)** | Tableau Workbook Auditor: dead fields, duplicate calculations, performance lint, and lineage, fully client-side. 10.5K+ visitors in its first month. |
+| **[tableau-lineage.com](https://tableau-lineage.com)** | Tableau Workbook Auditor: dead fields, duplicate calculations, performance lint, and lineage, fully client-side. 11 MCP tools on npm and the official MCP Registry. |
 | **[Eigen-Rho](https://eigen-rho.com)** | AI-proctored technical assessments, graded against live Postgres execution instead of trusting the model. |
 | **[ClipShuttle](https://andey0saikiran.github.io/clipshuttle/)** | A YouTube-to-Premiere panel for a working video editor, built end-to-end with Claude Code ([repo](https://github.com/andey0Saikiran/clipshuttle)). |
 
