@@ -20,7 +20,7 @@
 | **[HEOR Studio](https://heor-studio.andey-s.workers.dev)** | Study protocols in, machine-verified SAS + SQL out. 2,563 executed checks across 24 groups, 0 failing, mutation-tested. Refuses analyses it cannot compute honestly. |
 | **[Eigen-Rho](https://eigen-rho.com)** | A live SQL interview platform that grades each answer by running it on Postgres instead of trusting a model. |
 | **[ClipShuttle](https://saikiranandey.com/clipshuttle/)** | An open-source Adobe Premiere Pro extension, built end to end with Claude Code ([repo](https://github.com/andey0Saikiran/clipshuttle)). |
-| **[Agent Build Coach](https://github.com/andey0Saikiran/agent-build-coach)** | A Claude Code coach for building an AI agent from a written brief in 60 minutes, then proving it with simulated-caller evals graded in code. Plugin, local web UI, practice cases, MIT. |
+| **[Agent Build Coach](https://github.com/andey0Saikiran/agent-build-coach)** | A Claude Code coach for building an AI agent from a written brief in 60 minutes, then proving it with simulated-caller evals graded in code. Plugin, local web UI, practice cases, MIT ([Medium write-up](https://medium.com/@saiki.andey/learning-to-build-an-ai-agent-live-with-an-ai-coach-440a5d604a68)). |
 
 The through-line: I don't trust numbers I can't check. Everything above executes its own output against ground truth before showing it to anyone.
 
